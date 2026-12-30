@@ -2466,7 +2466,7 @@ function webUi() {
 webUi();
 API = webApi();
 start().then(() => {
-  if (WEB.local) toast("Đang chạy thử: dữ liệu chỉ lưu trên trình duyệt này.", "");
+  if (WEB.local) toast("Nháp, lịch sử và cài đặt được lưu trên trình duyệt của máy này.", "");
   else if (!WEB.uid) toast("Bạn chưa đăng nhập claude.ai nên không lưu được cài đặt cá nhân.", "err");
 });
 
